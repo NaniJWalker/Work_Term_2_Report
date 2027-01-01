@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Co-op Work Term Report | Koshiv Abhi — Information Security Analyst</title>
+<title>Co-op Work Term Report | Koshiv Abhi | Information Security Analyst</title>
 <style>
   :root {
     --bg: #0a0e14;
@@ -55,7 +55,6 @@
       linear-gradient(160deg, #0e1620 0%, #0a0e14 100%);
     border-bottom: 1px solid var(--panel-border);
   }
-  /* animated scanline */
   header::after {
     content: "";
     position: absolute; left: 0; right: 0; top: 0; height: 2px;
@@ -136,6 +135,22 @@
     50% { box-shadow: 0 0 60px rgba(63,185,80,0.28), inset 0 0 40px rgba(63,185,80,0.12); }
   }
   @keyframes blink { 50% { opacity: 0; } }
+
+  /* ---------------- LOGO ---------------- */
+  .logo {
+    margin-top: 28px;
+    display: inline-flex;
+    align-items: center;
+    padding: 12px 20px;
+    border: 1px solid var(--panel-border);
+    border-radius: 12px;
+    background: rgba(255,255,255,0.02);
+  }
+  .logo img {
+    display: block;
+    height: 120px;
+    width: auto;
+  }
 
   /* ---------------- NAV ---------------- */
   nav {
@@ -370,14 +385,17 @@
     <p>
       This website is a portfolio of my co-op work term as an <strong>Information Security Analyst</strong>
       on the Security Team at <strong>Magnet Forensics</strong> during <strong>Fall Semester, Year 3</strong>.
-      My work centred on daily security checks, triaging and investigating security tickets in Jira, and working
-      with tools such as Arctic Wolf, Microsoft Defender, Azure Risky Sign-ins, and Microsoft Sentinel.
+      Most of my work revolved around daily security checks, triaging and investigating security tickets,
+      and getting comfortable with a handful of monitoring and management platforms.
     </p>
     <p>
       What I hope you take away from this report is how I grew from needing guidance on unfamiliar tickets to
-      handling them more independently &mdash; and how five deliberate learning goals shaped that growth. Each goal
+      handling them more independently, and how five deliberate learning goals shaped that growth. Each goal
       below includes my action plan, how I measured success, and my reflection on how I actually achieved it.
     </p>
+    <div class="logo">
+      <img src="images/magnet_logo.png" alt="Magnet Forensics logo">
+    </div>
   </section>
 
   <section id="employer">
@@ -392,7 +410,7 @@
           <strong>Magnet Forensics</strong> is a digital investigations software company that helps organizations
           acquire, analyze, report on, and manage digital evidence. Headquartered at 2220 University Avenue East,
           Suite 300, Waterloo, ON N2K 0A8, it is a large company with roughly 1,000+ employees. The area of computing
-          science most relevant to this employer is <strong>information security / cybersecurity operations</strong>,
+          most relevant to this employer is <strong>information security / cybersecurity operations</strong>,
           specifically threat detection, endpoint management, and incident response.
         </p>
         <p>
@@ -420,13 +438,13 @@
       </div>
       <div class="panel-body">
         <div class="goal-meta"><span class="tag">COMMUNICATING</span> Written Communication</div>
-        <h3>Clear Jira Documentation of Sprints, Tickets &amp; Progress</h3>
-        <p><strong>Goal:</strong> Be able to clearly document my sprints and tickets, alongside the progress I have made on each, on Jira.</p>
-        <p><strong>Action Plan:</strong> I practised writing detailed Jira updates explaining the steps taken, what the information collected could mean, and potential next steps, and reviewed past tickets to improve clarity.</p>
-        <p><strong>Measure of Success:</strong> Accurately describing steps, meaning, and next steps per ticket &mdash; and teammates understanding ticket status without follow-up questions.</p>
+        <h3>Clear Ticket Documentation of Sprints, Tickets &amp; Progress</h3>
+        <p><strong>Goal:</strong> Be able to clearly document my sprints and tickets, alongside the progress I have made on each, in our ticketing system.</p>
+        <p><strong>Action Plan:</strong> I practised writing detailed updates explaining the steps taken, what the information collected could mean, and potential next steps, and reviewed past tickets to improve clarity.</p>
+        <p><strong>Measure of Success:</strong> Accurately describing steps, meaning, and next steps per ticket, and teammates understanding ticket status without follow-up questions.</p>
         <div class="reflection">
           <strong>REFLECTION</strong>
-          Over my work term, I made a conscious effort to write Jira updates that clearly outlined the steps I took,
+          Over my work term, I made a conscious effort to write updates that clearly outlined the steps I took,
           what the findings meant, and my recommended next steps, and I noticed my teammates increasingly understood
           my ticket status without needing to follow up with me. Reviewing my earlier tickets also showed me how much
           clearer my documentation had become by the end of the term.
@@ -440,8 +458,8 @@
       </div>
       <div class="panel-body">
         <div class="goal-meta"><span class="tag">CRITICAL &amp; CREATIVE THINKING</span> Inquiry &amp; Analysis</div>
-        <h3>Independent Investigation in Entra, Intune &amp; Sentinel</h3>
-        <p><strong>Goal:</strong> Learn what to look for on sites like Entra, Intune, and Microsoft Sentinel so that I can more independently solve and close each ticket.</p>
+        <h3>Independent Investigation Across Identity, Device &amp; Monitoring Platforms</h3>
+        <p><strong>Goal:</strong> Learn what to look for across our identity, device management, and monitoring platforms so that I can more independently solve and close each ticket.</p>
         <p><strong>Action Plan:</strong> Study and practise identifying what changing IPs could entail, what a non-permission-granted device being used could mean, and why and how emails are suspicious; take notes on common patterns to build a reference guide.</p>
         <p><strong>Measure of Success:</strong> Developing consistent steps to identify malicious items or false positives, and closing tickets without escalation or help as often.</p>
         <div class="reflection">
@@ -462,13 +480,13 @@
         <div class="goal-meta"><span class="tag">CRITICAL &amp; CREATIVE THINKING</span> Depth &amp; Breadth of Understanding</div>
         <h3>Learning Unfamiliar Terminology &amp; Applications</h3>
         <p><strong>Goal:</strong> Be able to understand technical terms I have never used before and better learn to use unfamiliar applications through continuous trial and error.</p>
-        <p><strong>Action Plan:</strong> Dedicate a sprint to writing a high-level description of each site's purpose, and look up any unrecognized term immediately instead of skipping over it.</p>
-        <p><strong>Measure of Success:</strong> A high-level understanding of each site and its usage, and being able to explain what a site does and how it fits into the workflow in my own words.</p>
+        <p><strong>Action Plan:</strong> Dedicate a sprint to writing a high-level description of each platform's purpose, and look up any unrecognized term immediately instead of skipping over it.</p>
+        <p><strong>Measure of Success:</strong> A high-level understanding of each platform and its usage, and being able to explain what a platform does and how it fits into the workflow in my own words.</p>
         <div class="reflection">
           <strong>REFLECTION</strong>
-          Dedicating time to writing high-level descriptions of each site's purpose and looking up unfamiliar terms
+          Dedicating time to writing high-level descriptions of each platform's purpose and looking up unfamiliar terms
           right away helped me build a solid foundational understanding of the tools I was using. By the end of the
-          term, I could explain what each site does and how it fits into our workflow in my own words, which confirmed
+          term, I could explain what each one does and how it fits into our workflow in my own words, which confirmed
           I had genuinely absorbed the material.
         </div>
       </div>
@@ -500,7 +518,7 @@
       <div class="panel-body">
         <div class="goal-meta"><span class="tag">CRITICAL &amp; CREATIVE THINKING</span> Problem Solving</div>
         <h3>Taking Every Possible Step on Unfamiliar Tasks</h3>
-        <p><strong>Goal:</strong> Be able to look at tasks (Incidents, Epics, Vendors) that I don't know how to handle and still be able to take every step I can and know how to do.</p>
+        <p><strong>Goal:</strong> Be able to look at tasks (incidents, epics, vendors) that I don't know how to handle and still be able to take every step I can and know how to do.</p>
         <p><strong>Action Plan:</strong> Document what I have done and ask questions when unsure, and think through possible solutions first so I bring ideas to the conversation instead of just the problem.</p>
         <p><strong>Measure of Success:</strong> Consistently documenting progress and asking informed questions on unfamiliar tasks, and handling similar tasks more independently the next time.</p>
         <div class="reflection">
@@ -523,7 +541,7 @@
           I struggled most with proper documentation, largely because I prioritized doing the work over keeping track
           of it. This is a real problem: when I am gone, my incomplete tasks will be difficult for someone else to
           pick up and start. To work on this, I will try to be more patient and prioritize documentation in most
-          cases &mdash; for example, when someone messages me asking about the progress of their ticket, I should not
+          cases. For example, when someone messages me asking about the progress of their ticket, I should not
           immediately start on the task, but instead first document the fact that the user responded.
         </p>
       </div>
@@ -540,24 +558,28 @@
       <div class="panel-body">
         <p>
           As an Information Security Analyst co-op on Magnet Forensics' Security Team, my day-to-day work began with
-          daily checks at 9:00 am and 3:00 pm &mdash; reviewing Arctic Wolf, Azure Risky Sign-ins, confirming there
-          were no unassigned tickets in Jira, checking Microsoft Defender for incidents, and more. Beyond these
-          checks, my responsibilities fell into four major categories: <strong>fixing sudden security incidents</strong>,
-          <strong>creating better protocol or fixing pre-existing faulty policy and systems</strong>,
-          <strong>reviewing and rechecking existing vendors, websites, devices, and users</strong> to confirm they
-          remain safe (and renewing contracts or querying for potential fixes), and <strong>creating documentation or
-          AI agents</strong> to speed up the learning process or the tasks themselves.
+          daily checks at 9:00 am and 3:00 pm: reviewing alerts from our third-party monitoring provider,
+          checking risky sign-ins, confirming there were no unassigned tickets in our ticketing system, and
+          reviewing the Microsoft security portal for incidents. Beyond these checks, my responsibilities fell into
+          four major categories: <strong>fixing sudden security incidents</strong>, <strong>creating better protocol
+          or fixing pre-existing faulty policy and systems</strong>, <strong>reviewing and rechecking existing
+          vendors, websites, devices, and users</strong> to confirm they remain safe (and renewing contracts or
+          querying for potential fixes), and <strong>creating documentation or AI agents</strong> to speed up the
+          learning process or the tasks themselves.
         </p>
         <p>
           <strong>Most interesting/unique aspects:</strong> What surprised me most was how important uncertainty is in
           this role. If I was ever uncertain about any major aspect of an incident even after doing research, the
-          right move was to escalate &mdash; including unfamiliar ISPs, odd applications, weird executables, and
-          especially incidents I had never seen before (which applies doubly so for experienced analysts). A unique
-          aspect of this role is the emphasis on documentation: every ticket, policy, instruction, and other important
-          item must have documentation, and for sprint items we are expected to add a brief description every so often
-          to improve quality. What surprised me wasn't that documentation is expected, but how important it actually
-          is &mdash; I found myself confused by some sprint items I created months earlier because I had refused to add
-          a description or update my progress in the internal comments. We used Jira for tickets.
+          right move was to escalate, including unfamiliar ISPs, odd applications, weird executables, and
+          especially incidents I had never seen before (which applies doubly so for experienced analysts).
+        </p>
+        <p>
+          A unique aspect of this role is the emphasis on documentation: every ticket, policy, instruction, and other
+          important item must have documentation, and for sprint items we are expected to add a brief description
+          every so often to improve quality. What surprised me wasn't that documentation is expected, but how
+          important it actually is. I found myself confused by some sprint items I created months earlier
+          because I had refused to add a description or update my progress in the internal comments. We used a
+          ticketing system for all of this.
         </p>
         <p>
           <strong>Skills required &amp; where I learned them:</strong> I learned the importance of communication early
@@ -565,7 +587,7 @@
           whether reaching out was even worth it. Many incidents come from engineering or related teams using VMs or
           VPNs and different responsibilities on different operating systems; the knowledge from CIS 3110 (Operating
           Systems) and CIS 2750 (Software Systems Development and Integration) helped me better understand the alert
-          information that Defender generated, which allowed me to more effectively triage incidents.
+          information generated by our endpoint tools, which allowed me to more effectively triage incidents.
         </p>
       </div>
     </div>
@@ -574,17 +596,17 @@
   <section id="tools">
     <div class="section-label">05 // Tooling</div>
     <h2>Tools &amp; Applications</h2>
-    <p>These are the primary tools I worked with during my term and what each was used for.</p>
+    <p>These are the broad categories of tools I worked with during my term and what each was used for.</p>
     <div class="panel">
       <div class="panel-bar">
         <span class="panel-title">tooling.stack</span>
       </div>
       <div class="panel-body">
-        <p><strong>Jira</strong> &mdash; where we looked at and tracked tickets, sprints, and progress updates.</p>
-        <p><strong>Microsoft Defender</strong> &mdash; incident detection, email quarantine, and CVE management, alongside similar Microsoft tools like Intune, Entra, and Sentinel.</p>
-        <p><strong>Arctic Wolf</strong> &mdash; our third-party service provider, helping us find incidents undetectable by Defender.</p>
-        <p><strong>Tenable</strong> &mdash; used on some sprint items to inspect websites, including their TLS ciphers, DMARC records, SPF records, DNS records, and other important configuration details.</p>
-        <p><strong>Security Copilot &amp; Copilot Studio</strong> &mdash; used for a small amount of agent work; Copilot was the only permitted AI chatbot.</p>
+        <p><strong>Ticketing / project tracking</strong>: where we looked at and tracked tickets, sprints, and progress updates.</p>
+        <p><strong>Microsoft security applications</strong>: incident detection, email quarantine, risky sign-in review, device management, and vulnerability management across the broader Microsoft security suite.</p>
+        <p><strong>Third-party security services</strong>: an external provider that helped us surface incidents our internal tooling might not catch on its own.</p>
+        <p><strong>Management and inspection tools</strong>: used on some sprint items to inspect websites and infrastructure, including TLS ciphers, DMARC records, SPF records, DNS records, and other configuration details.</p>
+        <p><strong>AI assistants</strong>: used for a small amount of agent work; only the approved AI chatbot was permitted for use.</p>
       </div>
     </div>
   </section>
@@ -594,7 +616,7 @@
     <h2>Conclusions</h2>
     <p class="takeaway">
       If my audience were asked to describe this website, I would want them to say: <em>"This co-op student grew
-      from needing guidance on security tickets to investigating them independently &mdash; and documented that
+      from needing guidance on security tickets to investigating them independently, and documented that
       journey with clear goals, honest reflections, and a professional, security-themed portfolio."</em>
     </p>
     <p style="margin-top:16px;">
@@ -610,7 +632,7 @@
     <p>
       I would like to thank <strong>Bryce</strong>, my supervisor, and the Security Team at Magnet Forensics for
       their mentorship and patience. I would also like to thank <strong>Samiah</strong> for hosting the weekly co-op
-      meetings with fun, entertaining games &mdash; it was fun and helped me better feel welcomed into the company.
+      meetings with fun, entertaining games. It was fun and helped me better feel welcomed into the company.
       Finally, thank you to Kate McRoberts at the University of Guelph for their support throughout this work term.
     </p>
   </section>
